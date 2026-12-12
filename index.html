@@ -5,39 +5,171 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Feliz Primer Año</title>
     <style>
+        /* Fondo con monitos enamorados (patrón de emojis) */
         body {
-            background-color: #ffe6e6; /* Color rosita suave */
+            background-color: #ffe6e6;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Ctext x='20' y='40' font-size='30'%3E%F0%9F%90%B5%E2%9D%A4%EF%B8%8F%3C/text%3E%3Ctext x='70' y='100' font-size='30'%3E%F0%9F%90%B5%E2%9D%A4%EF%B8%8F%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
             font-family: 'Georgia', serif;
             text-align: center;
-            padding: 50px;
+            padding: 40px 20px;
             color: #4a4a4a;
+            margin: 0;
         }
-        h1 { color: #d6336c; }
+
+        /* Título con corazón blanco */
+        h1 {
+            color: #d6336c;
+            font-size: 2.2em;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+        }
+        h1 .corazon {
+            filter: brightness(0) invert(1); /* Convierte el emoji a blanco */
+            display: inline-block;
+        }
+
+        /* Collage de fotos */
+        .collage {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 15px;
+            background: rgba(255,255,255,0.85);
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .collage img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid white;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        }
+        /* Si aún no tienes fotos, se ven estos recuadros */
+        .collage .placeholder {
+            width: 100%;
+            height: 160px;
+            border-radius: 10px;
+            background: #ffd6e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2em;
+        }
+
+        /* Pie de página con los nombres */
+        .pie-nombres {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #d6336c;
+            margin: 15px 0 25px 0;
+            letter-spacing: 1px;
+        }
+        .pie-nombres span {
+            color: #a61e4d;
+        }
+
+        /* Tarjeta del poema */
         .poema {
-            background: white;
+            background: rgba(255,255,255,0.92);
             padding: 30px;
             border-radius: 15px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.1);
             max-width: 600px;
             margin: 0 auto;
             line-height: 1.8;
+            font-size: 1.05em;
         }
-        .frase-final { margin-top: 30px; font-style: italic; font-weight: bold; }
+        .frase-final {
+            margin-top: 25px;
+            font-style: italic;
+            font-weight: bold;
+            color: #d6336c;
+        }
+
+        /* Sección final: ¿Quieres ser mi novia? */
+        .pregunta-final {
+            max-width: 600px;
+            margin: 35px auto 10px auto;
+            background: rgba(255,255,255,0.92);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .pregunta-final h2 {
+            color: #d6336c;
+            margin-top: 0;
+        }
+        .boton-acepto {
+            background: #d6336c;
+            color: white;
+            border: none;
+            padding: 14px 40px;
+            font-size: 1.2em;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: inherit;
+            box-shadow: 0 4px 10px rgba(214,51,108,0.4);
+            transition: transform 0.2s, background 0.2s;
+        }
+        .boton-acepto:hover {
+            background: #a61e4d;
+            transform: scale(1.05);
+        }
+        #respuesta {
+            margin-top: 20px;
+            font-size: 1.2em;
+            color: #d6336c;
+            font-weight: bold;
+            min-height: 30px;
+        }
     </style>
 </head>
 <body>
 
-    <h1>Feliz Primer Año, Mi Amor 💖</h1>
-    
+    <h1>Feliz Primer Año, Mi Amor <span class="corazon">💖</span></h1>
+
+    <!-- COLLAGE DE FOTOS: reemplaza los src con tus imágenes -->
+    <div class="collage">
+        <img src="[URL_DE_TU_FOTO_1]" alt="Nosotros 1">
+        <img src="[URL_DE_TU_FOTO_2]" alt="Nosotros 2">
+        <img src="[URL_DE_TU_FOTO_3]" alt="Nosotros 3">
+        <img src="[URL_DE_TU_FOTO_4]" alt="Nosotros 4">
+    </div>
+
+    <!-- PIE DE PÁGINA CON LOS NOMBRES -->
+    <div class="pie-nombres">
+        <span>[Tu Nombre]</span> &nbsp;❤&nbsp; <span>[Su Nombre]</span>
+    </div>
+
+    <!-- POEMA -->
     <div class="poema">
-        <!-- Aquí pega tu poema. Cambia esto: -->
-        <p>Escribe aquí tu poema línea por línea.<br>
-        Puedes usar <br> para hacer saltos de línea.</p>
-        
+        <p>
+            Escribe aquí tu poema línea por línea.<br>
+            Puedes usar &lt;br&gt; para hacer saltos de línea.<br>
+            Y así darle el ritmo que tú quieras.
+        </p>
         <p class="frase-final">
             "Gracias por este año tan increíble."
         </p>
     </div>
+
+    <!-- PREGUNTA FINAL -->
+    <div class="pregunta-final">
+        <h2>¿Quieres ser mi novia?</h2>
+        <button class="boton-acepto" onclick="aceptar()">Acepto 💕</button>
+        <div id="respuesta"></div>
+    </div>
+
+    <script>
+        function aceptar() {
+            document.getElementById('respuesta').innerHTML =
+                '¡Sabía que dirías que sí! 🥰<br>Te amo con todo mi corazón. 💖';
+        }
+    </script>
 
 </body>
 </html>
