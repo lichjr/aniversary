@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Feliz Primer Año</title>
     <style>
-        /* 1. Fondo general con monitos SOLO en el contorno */
         body {
             background-color: #ffe6e6;
             background-image: 
@@ -21,7 +20,6 @@
             margin: 0;
         }
 
-        /* 2. Título con fondo blanco y corazón blanco */
         h1 {
             color: #d6336c;
             font-size: 2.2em;
@@ -33,11 +31,16 @@
             margin-bottom: 20px;
         }
         h1 .corazon {
-            filter: brightness(0) invert(1);
+            filter: brightness(0) invert(1); /* Blanco */
             display: inline-block;
+            text-shadow: 
+                -1.5px -1.5px 0 #000,  
+                 1.5px -1.5px 0 #000,
+                -1.5px  1.5px 0 #000,
+                 1.5px  1.5px 0 #000,
+                 0px    0px   6px rgba(0,0,0,0.7);
         }
 
-        /* 3. Collage de fotos */
         .collage {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -51,14 +54,15 @@
         }
         .collage img {
             width: 100%;
-            height: 160px;
+            height: auto;
+            aspect-ratio: 1 / 1;
             object-fit: cover;
+            object-position: center 25%;
             border-radius: 10px;
             border: 3px solid #ffe6e6;
             box-shadow: 0 2px 6px rgba(0,0,0,0.1);
         }
 
-        /* Pie de página con los nombres */
         .pie-nombres {
             font-size: 1.3em;
             font-weight: bold;
@@ -74,7 +78,6 @@
             color: #a61e4d;
         }
 
-        /* 4. Tarjeta del poema */
         .poema {
             background: #ffffff;
             padding: 30px;
@@ -86,7 +89,7 @@
             font-size: 1.05em;
             position: relative;
             z-index: 10;
-            text-align: left; /* Poema alineado a la izquierda para que se lea como poesía */
+            text-align: left;
         }
         .poema h3 {
             text-align: center;
@@ -102,7 +105,6 @@
             text-align: center;
         }
 
-        /* 5. Sección final */
         .pregunta-final {
             max-width: 600px;
             margin: 35px auto 10px auto;
@@ -146,7 +148,6 @@
 
     <h1>Feliz Primer Año, Mi Amor <span class="corazon">💖</span></h1>
 
-    <!-- COLLAGE DE FOTOS -->
     <div class="collage">
         <img src="https://raw.githubusercontent.com/lichjr/aniversary/main/WhatsApp%20Image%202026-12-09%20at%2012.31.32.jpeg" alt="Nosotros 1">
         <img src="https://raw.githubusercontent.com/lichjr/aniversary/main/WhatsApp%20Image%202026-12-14%20at%2017.47.15.jpeg" alt="Nosotros 2">
@@ -154,12 +155,10 @@
         <img src="https://raw.githubusercontent.com/lichjr/aniversary/main/WhatsApp%20Image%202026-12-14%20at%2017.49.51.jpeg" alt="Nosotros 4">
     </div>
 
-    <!-- PIE DE PÁGINA CON LOS NOMBRES -->
     <div class="pie-nombres">
-        <span>[Tu Nombre]</span> &nbsp;❤&nbsp; <span>[Su Nombre]</span>
+        <span>[Panzas]</span> &nbsp;❤&nbsp; <span>[Pancitas]</span>
     </div>
 
-    <!-- POEMA -->
     <div class="poema">
         <h3>El cazador de momentos</h3>
         <p>
@@ -221,7 +220,6 @@
         </p>
     </div>
 
-    <!-- PREGUNTA FINAL -->
     <div class="pregunta-final">
         <h2>¿Quieres ser mi novia?</h2>
         <button class="boton-acepto" onclick="aceptar()">Acepto 💕</button>
