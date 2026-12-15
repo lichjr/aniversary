@@ -7,8 +7,7 @@
     <style>
         /* 1. Fondo general con monitos SOLO en el contorno */
         body {
-            background-color: #ffe6e6; /* Color de fondo base */
-            /* Este gradiente crea un "marco" donde solo en las orillas se ven los monitos */
+            background-color: #ffe6e6;
             background-image: 
                 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Ctext x='15' y='40' font-size='25'%3E%F0%9F%90%B5%E2%9D%A4%EF%B8%8F%3C/text%3E%3Ctext x='55' y='80' font-size='25'%3E%F0%9F%90%B5%E2%9D%A4%EF%B8%8F%3C/text%3E%3C/svg%3E"),
                 linear-gradient(to bottom, rgba(255,230,230,0) 0%, rgba(255,230,230,1) 15%, rgba(255,230,230,1) 85%, rgba(255,230,230,0) 100%);
@@ -22,7 +21,7 @@
             margin: 0;
         }
 
-        /* 2. Título con fondo blanco para que resalte y corazón blanco */
+        /* 2. Título con fondo blanco y corazón blanco */
         h1 {
             color: #d6336c;
             font-size: 2.2em;
@@ -34,11 +33,11 @@
             margin-bottom: 20px;
         }
         h1 .corazon {
-            filter: brightness(0) invert(1); /* Corazón blanco */
+            filter: brightness(0) invert(1);
             display: inline-block;
         }
 
-        /* 3. Collage de fotos con fondo sólido */
+        /* 3. Collage de fotos */
         .collage {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -46,7 +45,7 @@
             max-width: 500px;
             margin: 20px auto;
             padding: 15px;
-            background: #ffffff; /* Blanco sólido */
+            background: #ffffff;
             border-radius: 15px;
             box-shadow: 0 4px 12px rgba(0,0,0,0.15);
         }
@@ -57,17 +56,6 @@
             border-radius: 10px;
             border: 3px solid #ffe6e6;
             box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-        }
-        /* Si no hay fotos, se ven corazones */
-        .collage .placeholder {
-            width: 100%;
-            height: 160px;
-            border-radius: 10px;
-            background: #ffd6e0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3em;
         }
 
         /* Pie de página con los nombres */
@@ -86,9 +74,9 @@
             color: #a61e4d;
         }
 
-        /* 4. Tarjeta del poema con fondo blanco sólido */
+        /* 4. Tarjeta del poema */
         .poema {
-            background: #ffffff; /* Blanco sólido para que no se transparente nada */
+            background: #ffffff;
             padding: 30px;
             border-radius: 15px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.15);
@@ -98,19 +86,27 @@
             font-size: 1.05em;
             position: relative;
             z-index: 10;
+            text-align: left; /* Poema alineado a la izquierda para que se lea como poesía */
+        }
+        .poema h3 {
+            text-align: center;
+            color: #d6336c;
+            font-size: 1.4em;
+            margin-bottom: 20px;
         }
         .frase-final {
             margin-top: 25px;
             font-style: italic;
             font-weight: bold;
             color: #d6336c;
+            text-align: center;
         }
 
-        /* 5. Sección final: ¿Quieres ser mi novia? */
+        /* 5. Sección final */
         .pregunta-final {
             max-width: 600px;
             margin: 35px auto 10px auto;
-            background: #ffffff; /* Blanco sólido */
+            background: #ffffff;
             padding: 25px;
             border-radius: 15px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.15);
@@ -150,19 +146,12 @@
 
     <h1>Feliz Primer Año, Mi Amor <span class="corazon">💖</span></h1>
 
-      <!-- COLLAGE DE FOTOS -->
+    <!-- COLLAGE DE FOTOS -->
     <div class="collage">
         <img src="https://raw.githubusercontent.com/lichjr/aniversary/main/WhatsApp%20Image%202026-12-09%20at%2012.31.32.jpeg" alt="Nosotros 1">
         <img src="https://raw.githubusercontent.com/lichjr/aniversary/main/WhatsApp%20Image%202026-12-14%20at%2017.47.15.jpeg" alt="Nosotros 2">
         <img src="https://raw.githubusercontent.com/lichjr/aniversary/main/WhatsApp%20Image%202026-12-14%20at%2017.48.25.jpeg" alt="Nosotros 3">
         <img src="https://raw.githubusercontent.com/lichjr/aniversary/main/WhatsApp%20Image%202026-12-14%20at%2017.49.51.jpeg" alt="Nosotros 4">
-    </div>
-    <!-- Y pega este, cambiando las URL por las de tus fotos: -->
-    <div class="collage">
-        <div class="placeholder">💑</div>
-        <div class="placeholder">💏</div>
-        <div class="placeholder">🥰</div>
-        <div class="placeholder">💖</div>
     </div>
 
     <!-- PIE DE PÁGINA CON LOS NOMBRES -->
@@ -172,10 +161,60 @@
 
     <!-- POEMA -->
     <div class="poema">
+        <h3>El cazador de momentos</h3>
         <p>
-            Escribe aquí tu poema línea por línea.<br>
-            Puedes usar &lt;br&gt; para hacer saltos de línea.<br>
-            Y así darle el ritmo que tú quieras.
+            Tú no te das cuenta,<br>
+            pero te estoy tan atento,<br>
+            tan constante en ti,<br>
+            preparado y alerta<br>
+            para arrebatarte esos instantes<br>
+            que sin querer<br>
+            echas en la papelera de la vida,<br>
+            pero que para mí<br>
+            son mensajes eternos.
+        </p>
+        <p>
+            Cuando despiertas,<br>
+            me quedo con tu primer parpadeo,<br>
+            te lo arranco de cuajo<br>
+            porque es tu saludo a la vida.
+        </p>
+        <p>
+            Esa primera gota del jabón<br>
+            que roza tu cabello<br>
+            me la guardo para limpiar mi<br>
+            sucio deseo de quererte.
+        </p>
+        <p>
+            Aquel paso al volver a casa<br>
+            (era el paso número 3612 de aquel día)<br>
+            me lo he quedado, y será tan mío<br>
+            que ni el tiempo se acordará de él.
+        </p>
+        <p>
+            Ese gesto con tu mano,<br>
+            que se abre otorgando,<br>
+            que es indiferencia para quien te conoce,<br>
+            pero que para mí<br>
+            es el mayor descubrimiento.
+        </p>
+        <p>
+            Aquella consonante, dentro de aquella palabra<br>
+            donde tus labios se juntaban convencidos,<br>
+            la quiero para mí,<br>
+            quizás porque sea lo más parecido al beso<br>
+            que nunca pueda darte.
+        </p>
+        <p>
+            Tu instante de aburrimiento,<br>
+            con el codo en la mesa y el puño bajo la mandíbula,<br>
+            ese momento que quieres que acabe,<br>
+            yo te lo quito para divertirme<br>
+            y entretenerme contigo siempre que lo necesite.
+        </p>
+        <p>
+            Tú no te das cuenta,<br><br>
+            pero te estoy tan atento.
         </p>
         <p class="frase-final">
             "Gracias por este año tan increíble."
